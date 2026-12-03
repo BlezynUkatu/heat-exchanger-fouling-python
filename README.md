@@ -35,6 +35,11 @@ In this model, the added fouling resistance reduces heat duty by **20.1%**. Inpu
 
 ![Effect of fouling resistance on duty and outlet temperatures](figures/02_fouling.png?v=2)
 
+## Featured on LinkedIn
+
+- Part 1, heat recovery and cold-side flow: https://www.linkedin.com/feed/update/urn:li:activity:7529166277563817985/
+- Part 2, the effect of fouling: see [Blessing Ukatu's LinkedIn posts](https://www.linkedin.com/in/ukatu-blessing/recent-activity/all/)
+
 ## Run
 
 Install Python 3, then run `pip install -r requirements.txt` and `python model.py`.
