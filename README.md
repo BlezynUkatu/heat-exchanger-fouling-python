@@ -38,7 +38,7 @@ In this model, the added fouling resistance reduces heat duty by **20.1%**. Inpu
 ## Featured on LinkedIn
 
 - Part 1, heat recovery and cold-side flow: https://www.linkedin.com/feed/update/urn:li:activity:7529166277563817985/
-- Part 2, the effect of fouling: see [Blessing Ukatu's LinkedIn posts](https://www.linkedin.com/in/ukatu-blessing/recent-activity/all/)
+- Part 2, the effect of fouling: https://www.linkedin.com/feed/update/urn:li:activity:7534237808874606592/
 
 ## Run
 
